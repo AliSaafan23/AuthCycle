@@ -1,0 +1,27 @@
+{
+  "welcome": "Welcome to our API",
+  "errors": {
+    "validation_failed": "Validation Failed",
+    "route_not_found": "Route not found",
+    "unauthorized": "Unauthorized access",
+    "server_error": "Server error"
+  },
+  "validation": {
+    "name_required": "Name is required",
+    "name_min_length": "Name must be at least 3 characters",
+    "email_required": "Email is required",
+    "email_invalid": "Invalid email format",
+    "password_required": "Password is required",
+    "password_min_length": "Password must be at least 6 characters"
+  },
+  "auth": {
+    "email_exists": "Email already exists",
+    "register_success": "Account created successfully",
+    "invalid_credentials": "Invalid credentials",
+    "login_success": "Login successful",
+    "user_not_found": "User not found",
+    "token_required": "Authentication token required",
+    "token_invalid": "Invalid or expired authentication token",
+    "profile_success": "User profile retrieved successfully"
+  }
+}

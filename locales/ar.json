@@ -1,0 +1,27 @@
+{
+  "welcome": "مرحباً بك في API الخاص بنا",
+  "errors": {
+    "validation_failed": "فشل التحقق من صحة البيانات",
+    "route_not_found": "المسار غير موجود",
+    "unauthorized": "غير مصرح بالوصول",
+    "server_error": "خطأ في الخادم"
+  },
+  "validation": {
+    "name_required": "الاسم مطلوب",
+    "name_min_length": "يجب أن يكون الاسم 3 أحرف على الأقل",
+    "email_required": "البريد الإلكتروني مطلوب",
+    "email_invalid": "صيغة البريد الإلكتروني غير صحيحة",
+    "password_required": "كلمة المرور مطلوبة",
+    "password_min_length": "يجب أن تكون كلمة المرور 6 أحرف على الأقل"
+  },
+  "auth": {
+    "email_exists": "البريد الإلكتروني مستخدم بالفعل",
+    "register_success": "تم إنشاء الحساب بنجاح",
+    "invalid_credentials": "بيانات الدخول غير صحيحة",
+    "login_success": "تم تسجيل الدخول بنجاح",
+    "user_not_found": "المستخدم غير موجود",
+    "token_required": "مطلوب رمز المصادقة",
+    "token_invalid": "رمز المصادقة غير صالح أو منتهي الصلاحية",
+    "profile_success": "تم جلب بيانات المستخدم بنجاح"
+  }
+}
